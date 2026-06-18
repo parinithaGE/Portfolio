@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"|>
+    <script src="https://kit.fontawesome.com/1d95b18ed3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="images/logo.jpeg" class="logo">
+            <ul id="sidemenu">
+                <li><a href='#header'>Home</a></li>
+                <li><a href='#about'>About</a></li>
+                <li><a href='#services'>Service</a></li>
+                <li><a href='#portfolio'>Portfolio</a></li>
+                <li><a href='#contact'>Contact</a></li>
+                <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-list" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <p>BCA Student</p>
+            <h1>Hi, I'm<span> Parinitha</span><br> from Banglore.</h1>
+        </div>
+
+    </div>
+
+</div>
+<!--------about-->
+<div id="about">
+    <div class="container"></div>
+    <div class="row">
+        <div class="about-col-1">
+            <img src="images/my_pic.jpeg">
+        </div>
+        <div class="about-col-2">
+            <h1 class="sub-title">About me</h1>
+            <p>I’m Parinitha GE, a student at MS Ramaiah College with a strong foundation in AI, machine learning, data analytics, and software development. I’ve worked on projects like iris classification, house price prediction, and customer segmentation, gaining hands-on experience in Python, Java, SQL, ML model building, data preprocessing, and analytics workflows.
+            I’m skilled with tools like VS Code, Jupyter Notebook, Google Colab, Excel, Oracle, and Canva, and I actively explore technologies related to NLP, web scraping, database management, and front-end development (HTML, CSS, JavaScript).Passionate about building intelligent systems and solving real-world problems through data, I’m constantly learning, experimenting, and improving my technical abilities to create meaningful AI-driven solutions.</p>
+            <div class="tab-titles">
+                <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                <p class="tab-links" onclick="opentab('education')">Education</p>
+            </div>
+            <div class="tab-contents active-tab" id="skills">
+                <ul>
+                    <li><span>AIML</span><br>machine learning projects</li>
+                    <li><span>web development</span><br>front-end development</li>
+                    <li><span>data analytics</span><br>analytical skills</li>
+                </ul>
+            </div>
+            <div class="tab-contents" id="experience">
+                <ul>
+                    <li><span>AIML Internship</span><br>AIML<br>2025</li>
+                    
+                </ul>
+            </div>
+            <div class="tab-contents" id="education">
+                <ul>
+                    <li><span>MS RAMAIAH COLLEGE OF ARTS SCIENCE AND COMMERCE</span><br>BCA<br>cgpa:9.37<br>2026</li>
+                    <li><span>KLE PU Independent college</span><br>PUC<br>Percentage:89%<br>2022</li>
+                    <li><span>Vidya Vahini School</span><br>10th standard<br>Percentage:80%<br>2020</li>
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+</div>
+<!-------------services-->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>IRIS Classification</h2>
+                <p>worked on AI based classification models to improve accuracy and applied machine learning techniques for data analysis.</p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-crop"></i>
+                <h2>House Price Prediction</h2>
+                <p>Developed predictive models for housing prices using regression techniques for data analysis.</p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-app-store-ios"></i>
+                <h2>Customer Segmentation</h2>
+                <p>Segmented customer data using clustering algorithms and utilized insights to improve marketing strategies.</p>
+                <a href="#">Learn more</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!---------------portfolio--------------------->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My certificates</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/work-1.png">
+                <div class="layer">
+                    <h3>python for beginners</h3>
+                    <p>Gained foundational programming skills in Python, covering variables, data types, loops, functions, and error handling. Explored core libraries like NumPy, Pandas, and Matplotlib, and built mini projects such as calculators, text-based games, and simple automation scripts. Strengthened problem-solving and logical thinking with hands-on coding practice.</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                </div>
+                
+            </div>  
+            <div class="work">
+                <img src="images/work-2.png">
+                <div class="layer">
+                    <h3>SQL for data science</h3>
+                    <p>Learned to query and manage relational databases using SQL. Practiced filtering, sorting, joins, and aggregations to analyze large datasets. Applied SQL for data cleaning, preprocessing, and reporting, strengthening skills in data wrangling and preparing datasets for machine learning and analytics.</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>  
+            <div class="work">
+                <img src="images/work-3.png">
+                <div class="layer">
+                    <h3>AIML course</h3>
+                    <p>Introduced to the basics of Artificial Intelligence and Machine Learning. Learned fundamental concepts like supervised and unsupervised learning, data preprocessing, and simple model building using Python libraries such as scikit-learn. Gained initial hands-on practice with small datasets to understand how models are trained and evaluated.</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>    
+        </div>
+        <a href="#"class="btn">see more</a>
+    </div>
+</div>
+<!---------------------------contact---------------->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-envelope-circle-check"></i> parinithage13@gmail.com </p>
+                <p><i class="fa-solid fa-phone"></i> 9535140579 </p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/parinitha_9535/"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/parinitha-ge-726993314?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BNz0reZfvR9CvjKQwyQgh0w%3D%3D"><i class="fa-brands fa-square-linkedin"></i></a>
+                </div>
+                <a href="images/resume (1).pdf"  download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name"placeholder="your name"required>
+                    <input type="email" name="email" placeholder="your email" required>
+                    <textarea name="message" rows="6" placeholder="your message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+
+        </div>
+    </div>
+    <div class="copyright">
+        <p><i class="fa-solid fa-heart"></i> copyright @ parinitha</p>
+    </div>
+</div>
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents=document.getElementsByClassName("tab-contents");
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+
+        
+    </script>
+    <script>
+        var sidemenu=document.getElementById("sidemenu");
+        function openmenu(){
+            sidemenu.style.right="0";
+        }
+        function closemenu(){
+            sidemenu.style.right="-200px";
+        }
+    </script>
+    <script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbzUo6bg3OS4dGJksNvC9mHt4tN-Rmrwn2J-OlvyuZZk9l_h2xyLzy8-0VXWqfp_p94ZJg/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML="message sent successfully"
+        setTimeout(function(){
+            msg.innerHTML=""
+        },5000)
+        form.reset()
+
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+
+
+
+</body>
+</html>
